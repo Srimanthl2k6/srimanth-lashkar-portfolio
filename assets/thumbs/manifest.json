@@ -4,62 +4,98 @@
     "department": "latest",
     "link": "https://www.instagram.com/reel/Df2FMKrTYHg/?evlk=djBxZmUzeXdlbDBs",
     "file": "assets/thumbs/blood-on-the-leaves.jpg",
-    "source": "user-provided thumbnail (Screenshot_20270101_154708_Gallery.jpg)"
+    "source": "user-provided thumbnail (Screenshot_20270101_154708_Gallery.jpg)",
+    "webp": "assets/thumbs/blood-on-the-leaves.webp",
+    "width": 1079,
+    "height": 609,
+    "verified": true
   },
   {
     "title": "Uchitha Salaha",
     "department": "direction",
     "link": "https://youtu.be/g7pZB_Iti3w",
     "file": "assets/thumbs/uchitha-salaha.jpg",
-    "source": "https://i.ytimg.com/vi/g7pZB_Iti3w/maxresdefault.jpg"
+    "source": "https://i.ytimg.com/vi/g7pZB_Iti3w/maxresdefault.jpg",
+    "webp": "assets/thumbs/uchitha-salaha.webp",
+    "width": 1280,
+    "height": 720,
+    "verified": true
   },
   {
     "title": "Mukhachithram",
     "department": "direction",
     "link": "https://youtu.be/Nq0jipRCfe0",
     "file": "assets/thumbs/mukhachithram.jpg",
-    "source": "https://i.ytimg.com/vi/Nq0jipRCfe0/sddefault.jpg"
+    "source": "https://i.ytimg.com/vi/Nq0jipRCfe0/sddefault.jpg",
+    "webp": "assets/thumbs/mukhachithram.webp",
+    "width": 640,
+    "height": 358,
+    "verified": true
   },
   {
     "title": "Diksuchi",
     "department": "direction",
     "link": "https://youtu.be/qn4TlgO-b3E",
     "file": "assets/thumbs/diksuchi.jpg",
-    "source": "https://i.ytimg.com/vi/qn4TlgO-b3E/maxresdefault.jpg"
+    "source": "https://i.ytimg.com/vi/qn4TlgO-b3E/maxresdefault.jpg",
+    "webp": "assets/thumbs/diksuchi.webp",
+    "width": 1274,
+    "height": 720,
+    "verified": true
   },
   {
     "title": "Lilly",
     "department": "post",
     "link": "https://youtu.be/GcdCW_XRoCk",
     "file": "assets/thumbs/lilly.jpg",
-    "source": "https://i.ytimg.com/vi/GcdCW_XRoCk/maxresdefault.jpg"
+    "source": "https://i.ytimg.com/vi/GcdCW_XRoCk/maxresdefault.jpg",
+    "webp": "assets/thumbs/lilly.webp",
+    "width": 1280,
+    "height": 720,
+    "verified": true
   },
   {
     "title": "+- Love",
     "department": "post",
     "link": "https://youtu.be/dNU-HX5oyYE",
     "file": "assets/thumbs/plus-minus-love.jpg",
-    "source": "https://i.ytimg.com/vi/dNU-HX5oyYE/maxresdefault.jpg"
+    "source": "https://i.ytimg.com/vi/dNU-HX5oyYE/maxresdefault.jpg",
+    "webp": "assets/thumbs/plus-minus-love.webp",
+    "width": 1280,
+    "height": 720,
+    "verified": true
   },
   {
     "title": "Samayama",
     "department": "post",
     "link": "https://youtu.be/m4fGfNXF-cM",
     "file": "assets/thumbs/samayama.jpg",
-    "source": "https://i.ytimg.com/vi/m4fGfNXF-cM/maxresdefault.jpg"
+    "source": "https://i.ytimg.com/vi/m4fGfNXF-cM/maxresdefault.jpg",
+    "webp": "assets/thumbs/samayama.webp",
+    "width": 1280,
+    "height": 720,
+    "verified": true
   },
   {
     "title": "Gnapakam",
     "department": "post",
     "link": "https://youtu.be/N1nIEcFDQWY",
     "file": "assets/thumbs/gnapakam.jpg",
-    "source": "https://i.ytimg.com/vi/N1nIEcFDQWY/maxresdefault.jpg"
+    "source": "https://i.ytimg.com/vi/N1nIEcFDQWY/maxresdefault.jpg",
+    "webp": "assets/thumbs/gnapakam.webp",
+    "width": 1280,
+    "height": 720,
+    "verified": true
   },
   {
     "title": "Arjun's Krishna",
     "department": "post",
     "link": "https://youtu.be/_41YvwbRBJU",
     "file": "assets/thumbs/arjuns-krishna.jpg",
-    "source": "https://i.ytimg.com/vi/_41YvwbRBJU/maxresdefault.jpg"
+    "source": "https://i.ytimg.com/vi/_41YvwbRBJU/maxresdefault.jpg",
+    "webp": "assets/thumbs/arjuns-krishna.webp",
+    "width": 1280,
+    "height": 720,
+    "verified": true
   }
 ]
