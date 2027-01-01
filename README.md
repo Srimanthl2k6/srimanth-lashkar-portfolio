@@ -1,1 +1,0 @@
-# srimanth-lashkar-portfolio
