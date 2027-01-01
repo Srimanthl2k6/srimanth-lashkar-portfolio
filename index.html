@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srimanth Lashkar — Filmmaker</title>
+  <meta name="description" content="Filmography and cue sheet of filmmaker Srimanth Lashkar. Latest film: Blood on the Leaves.">
+  <meta name="theme-color" content="#0E0E0C">
+
+  <link rel="preload" href="assets/fonts/big-shoulders-display-800-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/courier-prime-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    (function () {
+      try {
+        var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var seen = window.sessionStorage && window.sessionStorage.getItem('sl_intro_seen') === '1';
+        if (!reduced && !seen) {
+          document.documentElement.classList.add('intro-active');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Intro Sequence (shown only once per session when JS is active & reduced-motion is off) -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__gate intro__gate--top"></div>
+    <div class="intro__gate intro__gate--bottom"></div>
+    <div class="intro__stage" id="intro-stage">
+      <div class="intro__frame intro__frame--tc is-current" data-frame="0">
+        <span class="intro__timecode" id="intro-timecode">00:00:00:00</span>
+      </div>
+      <div class="intro__frame intro__frame--word-bone" data-frame="1">
+        <span class="intro__display">SRIMANTH</span>
+      </div>
+      <div class="intro__frame intro__frame--word-ink" data-frame="2">
+        <span class="intro__display">LASHKAR</span>
+      </div>
+      <div class="intro__frame intro__frame--role" data-frame="3">
+        <span class="intro__role">FILMMAKER</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="topbar__name" href="#top">SRIMANTH LASHKAR</a>
+      <nav class="topbar__nav" aria-label="Primary sections">
+        <a href="#latest">LATEST</a>
+        <span class="topbar__sep" aria-hidden="true">/</span>
+        <a href="#direction">DIRECTION</a>
+        <span class="topbar__sep" aria-hidden="true">/</span>
+        <a href="#post">POST</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Latest Film -->
+    <section class="section latest" id="latest" aria-labelledby="latest-title">
+      <div class="container">
+        <h1 class="latest__title" id="latest-title">
+          <span class="latest__title-line">Blood on</span>
+          <span class="latest__title-line">the Leaves</span>
+        </h1>
+
+        <figure class="latest__still-wrap">
+          <a
+            class="still-link latest__still-link"
+            href="https://www.instagram.com/reel/Df2FMKrTYHg/?evlk=djBxZmUzeXdlbDBs"
+            target="_blank"
+            rel="noopener"
+            aria-label="Watch Blood on the Leaves on Instagram"
+          >
+            <img
+              class="still latest__still js-touch-still"
+              src="assets/thumbs/blood-on-the-leaves.jpg"
+              alt="Title artwork for Blood on the Leaves"
+              width="1079"
+              height="609"
+              decoding="async"
+            >
+          </a>
+        </figure>
+
+        <div class="latest__meta">
+          <p class="latest__genre">Psychedelic thriller short</p>
+          <p class="latest__credit">Written and directed by Srimanth Lashkar</p>
+          <p class="latest__status">Releasing soon</p>
+          <a
+            class="latest__cta"
+            href="https://www.instagram.com/reel/Df2FMKrTYHg/?evlk=djBxZmUzeXdlbDBs"
+            target="_blank"
+            rel="noopener"
+          >Watch on Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Direction Department -->
+    <section class="section direction" id="direction" aria-labelledby="direction-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title" id="direction-heading">Direction Department</h2>
+        </div>
+
+        <ol class="cue-sheet" id="cue-sheet">
+          <li class="cue-item">
+            <a
+              class="cue-row cue-row--released"
+              href="https://youtu.be/g7pZB_Iti3w"
+              target="_blank"
+              rel="noopener"
+              data-thumb="assets/thumbs/uchitha-salaha.jpg"
+              data-alt="Still from Uchitha Salaha"
+            >
+              <div class="cue-row__mobile-media">
+                <img
+                  class="still js-touch-still"
+                  src="assets/thumbs/uchitha-salaha.jpg"
+                  alt="Film still from Uchitha Salaha"
+                  width="1280"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <span class="cue-row__num">01</span>
+              <span class="cue-row__title">Uchitha Salaha</span>
+              <span class="cue-row__action">Watch</span>
+            </a>
+          </li>
+
+          <li class="cue-item">
+            <a
+              class="cue-row cue-row--released"
+              href="https://youtu.be/Nq0jipRCfe0"
+              target="_blank"
+              rel="noopener"
+              data-thumb="assets/thumbs/mukhachithram.jpg"
+              data-alt="Still from Mukhachithram"
+            >
+              <div class="cue-row__mobile-media">
+                <img
+                  class="still js-touch-still"
+                  src="assets/thumbs/mukhachithram.jpg"
+                  alt="Film still from Mukhachithram"
+                  width="640"
+                  height="358"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <span class="cue-row__num">02</span>
+              <span class="cue-row__title">Mukhachithram</span>
+              <span class="cue-row__action">Watch</span>
+            </a>
+          </li>
+
+          <li class="cue-item">
+            <a
+              class="cue-row cue-row--released"
+              href="https://youtu.be/qn4TlgO-b3E"
+              target="_blank"
+              rel="noopener"
+              data-thumb="assets/thumbs/diksuchi.jpg"
+              data-alt="Still from Diksuchi"
+            >
+              <div class="cue-row__mobile-media">
+                <img
+                  class="still js-touch-still"
+                  src="assets/thumbs/diksuchi.jpg"
+                  alt="Film still from Diksuchi"
+                  width="1274"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <span class="cue-row__num">03</span>
+              <span class="cue-row__title">Diksuchi</span>
+              <span class="cue-row__action">Watch</span>
+            </a>
+          </li>
+
+          <li class="cue-item">
+            <div class="cue-row cue-row--unreleased" tabindex="0">
+              <span class="cue-row__num">04</span>
+              <span class="cue-row__title">Salwaar mein Talwaar</span>
+              <span class="cue-row__action">Not publicly released</span>
+            </div>
+          </li>
+
+          <li class="cue-item">
+            <div class="cue-row cue-row--unreleased" tabindex="0">
+              <span class="cue-row__num">05</span>
+              <span class="cue-row__title">Ala... Ala... Ala...</span>
+              <span class="cue-row__action">Not publicly released</span>
+            </div>
+          </li>
+        </ol>
+
+        <aside class="cue-preview" id="cue-preview" aria-hidden="true">
+          <div class="cue-preview__frame">
+            <img class="cue-preview__img" id="cue-preview-img" src="assets/thumbs/uchitha-salaha.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 3. Post-Production Crew / Assistance -->
+    <section class="section post" id="post" aria-labelledby="post-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title" id="post-heading">Post-Production Crew / Assistance</h2>
+        </div>
+
+        <ol class="contact-sheet">
+          <li class="sheet-item sheet-item--span-7">
+            <figure class="sheet-card">
+              <a
+                class="still-link sheet-card__link"
+                href="https://youtu.be/GcdCW_XRoCk"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="sheet-card__media">
+                  <img
+                    class="still js-touch-still"
+                    src="assets/thumbs/lilly.jpg"
+                    alt="Film still from Lilly"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+                <figcaption class="sheet-card__caption">
+                  <span class="sheet-card__num">01</span>
+                  <span class="sheet-card__title">Lilly</span>
+                </figcaption>
+              </a>
+            </figure>
+          </li>
+
+          <li class="sheet-item sheet-item--span-5">
+            <figure class="sheet-card">
+              <a
+                class="still-link sheet-card__link"
+                href="https://youtu.be/dNU-HX5oyYE"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="sheet-card__media">
+                  <img
+                    class="still js-touch-still"
+                    src="assets/thumbs/plus-minus-love.jpg"
+                    alt="Film still from +- Love"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+                <figcaption class="sheet-card__caption">
+                  <span class="sheet-card__num">02</span>
+                  <span class="sheet-card__title">+- Love</span>
+                </figcaption>
+              </a>
+            </figure>
+          </li>
+
+          <li class="sheet-item sheet-item--span-4">
+            <figure class="sheet-card">
+              <a
+                class="still-link sheet-card__link"
+                href="https://youtu.be/m4fGfNXF-cM"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="sheet-card__media">
+                  <img
+                    class="still js-touch-still"
+                    src="assets/thumbs/samayama.jpg"
+                    alt="Film still from Samayama"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+                <figcaption class="sheet-card__caption">
+                  <span class="sheet-card__num">03</span>
+                  <span class="sheet-card__title">Samayama</span>
+                </figcaption>
+              </a>
+            </figure>
+          </li>
+
+          <li class="sheet-item sheet-item--span-4">
+            <figure class="sheet-card">
+              <a
+                class="still-link sheet-card__link"
+                href="https://youtu.be/N1nIEcFDQWY"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="sheet-card__media">
+                  <img
+                    class="still js-touch-still"
+                    src="assets/thumbs/gnapakam.jpg"
+                    alt="Film still from Gnapakam"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+                <figcaption class="sheet-card__caption">
+                  <span class="sheet-card__num">04</span>
+                  <span class="sheet-card__title">Gnapakam</span>
+                </figcaption>
+              </a>
+            </figure>
+          </li>
+
+          <li class="sheet-item sheet-item--span-4">
+            <figure class="sheet-card">
+              <a
+                class="still-link sheet-card__link"
+                href="https://youtu.be/_41YvwbRBJU"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="sheet-card__media">
+                  <img
+                    class="still js-touch-still"
+                    src="assets/thumbs/arjuns-krishna.jpg"
+                    alt="Film still from Arjun's Krishna"
+                    width="1280"
+                    height="720"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </div>
+                <figcaption class="sheet-card__caption">
+                  <span class="sheet-card__num">05</span>
+                  <span class="sheet-card__title">Arjun's Krishna</span>
+                </figcaption>
+              </a>
+            </figure>
+          </li>
+        </ol>
+
+        <div class="unreleased-block">
+          <h3 class="unreleased-block__heading">Not publicly released</h3>
+          <ol class="unreleased-list" start="6">
+            <li class="unreleased-list__item">
+              <span class="unreleased-list__num">06</span>
+              <span class="unreleased-list__title">Anaganaga</span>
+              <span class="unreleased-list__status">Not publicly released</span>
+            </li>
+            <li class="unreleased-list__item">
+              <span class="unreleased-list__num">07</span>
+              <span class="unreleased-list__title">Interlude</span>
+              <span class="unreleased-list__status">Not publicly released</span>
+            </li>
+            <li class="unreleased-list__item">
+              <span class="unreleased-list__num">08</span>
+              <span class="unreleased-list__title">Dawn Falls Twice</span>
+              <span class="unreleased-list__status">Not publicly released</span>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" aria-label="Footer">
+    <p class="footer__name" aria-hidden="true">SRIMANTH LASHKAR</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
